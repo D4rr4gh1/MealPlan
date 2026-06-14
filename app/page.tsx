@@ -1,3 +1,3 @@
 
-import MealPlan from "./MealPlan";
-export default function Page() { return <MealPlan />; }
+import AppShell from "./AppShell";
+export default function Page() { return <AppShell />; }
