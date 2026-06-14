@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 const DAYS = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
 const MEAL_KEYS = ["breakfast","snack1","lunch","snack2","dinner"];
