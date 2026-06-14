@@ -1,0 +1,9 @@
+{
+  "name": "Meal Plan",
+  "short_name": "Meals",
+  "display": "standalone",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#1a2e1a",
+  "icons": []
+}
